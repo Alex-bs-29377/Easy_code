@@ -28,8 +28,3 @@ def start_func(bot):
     @bot.on.message(action = "chat_unpin_message")
     async def unpin_message(message:Message):
         await message.answer("Сообщение откреплино")
-
-
-
-
-    

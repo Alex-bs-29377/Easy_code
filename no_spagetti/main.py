@@ -3,7 +3,7 @@ import aiohttp
 import asyncio
 
 from vkbottle import Bot, API, AiohttpClient
-from handlers import start, echo_bot, task1, task2, task3, task4, attach, action, state, keyboard, media_task
+from handlers import start, echo_bot, task1, task2, task3, task4, attach, action, state, keyboard, media_task, categories
 import os
 from dotenv import load_dotenv
 
@@ -24,7 +24,8 @@ async def main():
     bot = Bot(api=api)
 
     
-    keyboard.start_func(bot) 
+    # keyboard.start_func(bot)
+    categories.start_func(bot)
     state.start_funk(bot)
     action.start_func(bot)
     # attach.start_func(bot)
@@ -35,7 +36,7 @@ async def main():
     task1.start_func(bot)
     
     start.start_func(bot)
-    
+
     media_task.start_func(bot) 
     
     # await echo_bot.echo_password(bot)
